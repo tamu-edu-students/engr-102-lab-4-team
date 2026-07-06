@@ -71,13 +71,13 @@ Your program should perform the following general tasks:
 - Perform necessary decisions/procedures/calculations and store results in appropriately named variables
 - Output results to the screen using the format below
 
-Example output (using inputs `1`, `0.71`):
+Example output (using inputs `1`, `0.70`):
 ```
 How much did you pay? 1
-How much did it cost? 0.71
-You received $0.29 in change. That is...
+How much did it cost? 0.70
+You received $0.30 in change. That is...
 1 quarter
-4 pennies
+1 nickel
 ```
 
 Example output (using inputs `2`, `1.02`):
@@ -114,7 +114,7 @@ The purpose of this program is to give you practice with performing Boolean logi
 ### Part A: Inputting Boolean values from the keyboard
 Write a simple code to take as input from the user Boolean values from the keyboard for variables `a`, `b`, and `c`. The user will enter a value to indicate Boolean True and Boolean False from the keyboard, and your code should create a Boolean variable representing the user's input. **Use Boolean expressions to create these variables**; do **NOT** use `if-else` blocks. These Boolean variables will be used in Boolean expressions in parts B, C, and D.
 
-The user should be able to enter `True`, `T`, or `t` for Boolean `True`. To indicate Boolean `False`, the user should be able to enter `False`, `F`, or `f`. **Note**: Numeric input is **not** permissible. *If this proves to be a bit of a challenge, review Lecture 3 slides covering Boolean expressions and assignment.*
+The user should be able to enter `True`, `T`, or `t` for Boolean `True`. To indicate Boolean `False`, the user should be able to enter `False`, `F`, or `f`. **Note**: These are the only inputs provided to your program; there will be no numeric input. *If this proves to be a bit of a challenge, review Lecture 4 slides covering Boolean expressions and assignment.*
 
 ### Part B: Evaluating Booleans
 Add to your program code that evaluates the following Boolean expressions using the variables `a`, `b`, and `c` from Part A. The program should output the value `True` or `False` of the expression for the entered values. Use Boolean expressions; do **NOT** use `if-elif-else` blocks. See the example output below.
@@ -179,11 +179,19 @@ myeq += " + " + str(b) + "x"
 myeq += " - " + str(abs(c)) + " = 0"
 print(myeq)
 ```
-6. **Activity 4 (Boolean expressions) I can't use `if-elif-else` blocks?!** Nope! You don't need `if-elif-else` blocks for this activity. Instead, use Boolean expressions. You know, something like `a and not b` which evaluates to a Boolean value. Try saying it out loud (in English) then translate to Python. 
+6. **But what if I like `f-strings` more?** That's fine, you can use f-strings instead! This code will produce the same output as above:
+```python
+a = 1
+b = 2
+c = -5
+print(f"x^2 + {b}x - {abs(c)} = 0")
+```
 
-7. **Activity 4 (Boolean expressions) the comment test case is failing but I commented my code. What gives?** Did you include the comment to separate sections of your code? Make sure you have the right number of `#`'s on that line.
+7. **Activity 4 (Boolean expressions) I can't use `if-elif-else` blocks?!** Nope! You don't need `if-elif-else` blocks for this activity. Instead, use Boolean expressions. You know, something like `a and not b` which evaluates to a Boolean value. Try saying it out loud (in English) then translate to Python. 
+
+8. **Activity 4 (Boolean expressions) the comment test case is failing but I commented my code. What gives?** Did you include the comment to separate sections of your code? Make sure you have the right number of `#`'s on that line.
 
 Have a question you don't see here? Email your instructor!
 
 Based upon Dr. Keyser’s Original<br/>
-Revised Summer 2025 SNR
+Revised Summer 2026 SNR
