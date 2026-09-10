@@ -140,7 +140,7 @@ Odd number: True
 ### Part D: Other Activities (Optional 1 bonus point)
 - Part D is strongly suggested for those wanting to major in Computer Science, Computer Engineering, Electrical Engineering, or another computationally heavy field.
 - If you would like to learn more about Boolean Expression Simplification, [follow this link to see the basic laws of Boolean algebra](https://www.electronics-tutorials.ws/boolean/bool_6.html)
-- Keep in mind that multiplication represents Boolean `and` and addition represents Boolean `or`. That means `AB` is equivalent to `A and B`, `A+B` is equivalent to `A or B`, and `A-bar` is equivalent to `not A`.
+- Keep in mind that multiplication represents Boolean `and` and addition represents Boolean `or`. That means `AB` is equivalent to `A and B`, `A+B` is equivalent to `A or B`, and `Ā` is equivalent to `not A`.
 
 Add to your program above using the variables `a`, `b`, and `c` from Part A and evaluate the following Boolean expressions.  
 1. `(not (a and not b) or (not c and b)) and (not b) or (not a and b and not c) or (a and not b)`
